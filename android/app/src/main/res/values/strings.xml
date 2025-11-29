@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ChordMaster</string>
+    <string name="title_activity_main">ChordMaster</string>
+    <string name="package_name">com.isaia.chordmaster</string>
+    <string name="custom_url_scheme">com.isaia.chordmaster</string>
+</resources>
